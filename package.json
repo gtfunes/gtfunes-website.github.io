@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "browser-sync": "3.0.4",
-    "cssnano": "8.0.2",
+    "cssnano": "9.8.0",
     "gulp": "5.0.0",
     "gulp-autoprefixer": "9.0.0",
     "gulp-concat": "2.6.1",
@@ -19,12 +19,15 @@
     "gulp-sass": "5.1.0",
     "gulp-uglify": "3.0.2",
     "lodash": "4.18.1",
-    "postcss": "8.5.26"
+    "postcss": "8.5.34"
   },
   "devDependencies": {
     "sass": "1.77.6"
   },
   "overrides": {
-    "immutable": "4.3.9"
+    "immutable": "4.3.9",
+    "engine.io-client": {
+      "ws": "^8.23.0"
+    }
   }
 }
